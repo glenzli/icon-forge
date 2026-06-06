@@ -8,6 +8,7 @@
   },
   "dependencies": {
     "@tauri-apps/cli": "^2.2.3",
+    "commander": "^15.0.0",
     "sharp": "^0.33.5"
   }
 }
