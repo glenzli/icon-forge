@@ -1,0 +1,13 @@
+{
+  "name": "icon-forge",
+  "version": "1.0.0",
+  "description": "Automated pipeline for converting AI generated raw icons into Chrome and Tauri compliant assets.",
+  "main": "forge.js",
+  "scripts": {
+    "start": "node forge.js"
+  },
+  "dependencies": {
+    "@tauri-apps/cli": "^2.2.3",
+    "sharp": "^0.33.5"
+  }
+}
