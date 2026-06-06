@@ -5,9 +5,8 @@ description: Automatically process a raw image logo into a complete set of Chrom
 
 # Icon Forge Skill
 
-[English](#english) | [中文](#chinese)
+[English](#english) | [中文](#中文)
 
-<a name="english"></a>
 ## English
 **Icon Forge** is a CLI pipeline tool that uses AI (`rembg`) to extract transparent backgrounds for browser extensions and uses `sharp` + `@tauri-apps/cli` to generate Apple-standard squircle padded icons for desktop applications.
 
@@ -29,7 +28,6 @@ node forge.js -i <path-to-raw-image> -o <output-directory>
 
 ---
 
-<a name="chinese"></a>
 ## 中文
 **Icon Forge** 是一个 CLI 流水线工具，它使用 AI (`rembg`) 提取用于浏览器插件的透明背景图标，并使用 `sharp` + `@tauri-apps/cli` 生成符合苹果标准圆角矩形（Squircle）的桌面端应用图标。
 

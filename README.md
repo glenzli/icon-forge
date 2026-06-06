@@ -1,8 +1,7 @@
 # Icon Forge 🛠️
 
-[English](#english) | [中文](#chinese)
+[English](#english) | [中文](#中文)
 
-<a name="english"></a>
 ## English
 
 **Icon Forge** is an automated pipeline tool for converting AI-generated raw icons into fully compliant assets for Chrome Extensions and Tauri OS desktop applications (macOS/Win/Linux/iOS/Android). It integrates deep learning background removal and high-speed image processing.
@@ -32,7 +31,6 @@ Run `node forge.js --help` to see all available configuration options (e.g., ove
 
 ---
 
-<a name="chinese"></a>
 ## 中文
 
 **Icon Forge** 是一个自动化工作流工具，用于将 AI 生成的原始图标自动转换为符合 Chrome 浏览器插件和 Tauri 桌面端/移动端跨平台应用标准格式的资产（macOS/Win/Linux/iOS/Android）。它集成了深度学习抠图和高速图像处理技术。
