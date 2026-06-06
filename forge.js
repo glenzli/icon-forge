@@ -40,8 +40,9 @@ const alphaPath = path.join(outDir, 'alpha.png');
 if (!options.skipRembg) {
   console.log('✨ 1/4 Extracting transparent background using AI...');
   try {
-    // Activate venv and run rembg
-    execSync(`source venv/bin/activate && rembg i "${inputPath}" "${alphaPath}"`, { stdio: 'inherit', shell: '/bin/bash' });
+    // Activate venv relative to the location of forge.js and run rembg
+    const venvActivate = path.join(__dirname, 'venv/bin/activate');
+    execSync(`source "${venvActivate}" && rembg i "${inputPath}" "${alphaPath}"`, { stdio: 'inherit', shell: '/bin/bash' });
   } catch (e) {
     console.error('Failed to run rembg. Ensure you have run setup.sh first.');
     process.exit(1);

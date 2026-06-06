@@ -1,1 +1,3 @@
+# Python requirements for Icon Forge / Icon Forge 的 Python 依赖
+# 'rembg[cpu,cli]' provides AI background removal tools / 提供 AI 背景提取工具
 rembg[cpu,cli]
