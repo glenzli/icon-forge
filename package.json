@@ -1,10 +1,16 @@
 {
   "name": "icon-forge",
   "version": "1.0.0",
-  "description": "Automated pipeline for converting AI generated raw icons into Chrome and Tauri compliant assets. | 自动将 AI 原始图标转换为 Chrome 和 Tauri 标准资产的流水线工具。",
+  "private": true,
+  "description": "Convert existing icons into Chrome extension and Tauri desktop/mobile assets.",
+  "license": "MIT",
   "main": "forge.js",
   "scripts": {
-    "start": "node forge.js"
+    "start": "node forge.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
   },
   "dependencies": {
     "@tauri-apps/cli": "^2.2.3",

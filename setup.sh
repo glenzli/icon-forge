@@ -1,15 +1,17 @@
 #!/bin/bash
-set -e
+set -euo pipefail
 
-echo "📦 Installing Node dependencies..."
+ICON_FORGE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ICON_FORGE_DIR"
+
+echo "📦 Installing Node.js dependencies..."
 npm install
 
-echo "🐍 Setting up Python Virtual Environment..."
+echo "🐍 Setting up the Python virtual environment..."
 if [ ! -d "venv" ]; then
   python3 -m venv venv
 fi
 
-source venv/bin/activate
-pip install -r requirements.txt
+venv/bin/python -m pip install -r requirements.txt
 
-echo "✅ Setup complete! Usage: node forge.js <input.png> <output_dir>"
+echo "✅ Setup complete. Usage: node forge.js -i <input.png> -o <output-directory>"
